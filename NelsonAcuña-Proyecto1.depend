@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1758261738 source:g:\mi unidad\uned\ii cuatrimestre 2025\codeblocks projects\nelsonacuña-proyecto1\main.cpp
+	<iostream>
+	<locale.h>
+	<iomanip>
+	<conio.h>
+	<vector>
+	<ctime>
+	<sstream>
+
